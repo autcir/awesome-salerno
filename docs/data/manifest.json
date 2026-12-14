@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-11T00:00:00Z",
+  "generated_at": "2026-11-06T00:00:00Z",
   "generator": "scripts/build_manifest.py",
   "dataset": {
     "name": "awesome-salerno",
@@ -8,16 +8,16 @@
   },
   "counts": {
     "all_json": {
-      "total": 5529,
+      "total": 5530,
       "sentieri": 1658,
       "monumenti": 3479,
       "spiagge": 78,
-      "eventi": 49,
+      "eventi": 50,
       "panorami": 253,
       "parchi": 12
     },
-    "eventi_json": 49,
-    "eventi_scraped_json": 48,
+    "eventi_json": 50,
+    "eventi_scraped_json": 54,
     "link_wikipedia": 244
   },
   "licensing": {
@@ -25,7 +25,7 @@
     "sources": [
       {
         "source": "curated",
-        "records": 46,
+        "records": 47,
         "name": "Curatori del progetto (verificate su fonti pubbliche)",
         "license": "da confermare dal titolare (LICENSE dichiara CC0-1.0)",
         "attribution": null,
@@ -66,32 +66,32 @@
     {
       "path": "README.md",
       "bytes": 6184,
-      "sha256": "e785761eecab63381365669660f495d7a26a53d2e7bdcbf38b78cb4bc5e1a07e"
+      "sha256": "8d3ea5413a01504dc20c0c831c8f6651a95dcec4e6c2a384405bd847a6d930d4"
     },
     {
       "path": "all.json",
-      "bytes": 3479630,
-      "sha256": "5feeb83255f631f5a24625afdee2c2ac0f5d6ffba90b0c7e7c6bb9c727865395"
+      "bytes": 3717273,
+      "sha256": "de984158dfd3df187be5d88d5f1876aa1b4ba1c22ce4b102e50fa0736580039c"
     },
     {
       "path": "awesome-salerno.geojson",
-      "bytes": 3777270,
-      "sha256": "eaac85a4ddf24645decdcd3458a27d52efd5d0f7ae0cc51fc313e76da41ae138"
+      "bytes": 3778813,
+      "sha256": "67dedaa9177cc4f7c03c3c881ad46832982c0abf13e0ea9398a6afab15f24825"
     },
     {
       "path": "awesome-salerno.kml",
-      "bytes": 2727921,
-      "sha256": "cc05b593bfddd53e7b88ffe24b268e9a4fce4f7a012b17f1aa4bf9c7c1646c70"
+      "bytes": 2729455,
+      "sha256": "a96e1c166c808e21bfb8c1a125c8b526fbaef347332fcdf7a3976ec906ceebfe"
     },
     {
       "path": "awesome-salerno.kmz",
-      "bytes": 285006,
-      "sha256": "e44f120722f42a3c367b14b780b6cb0cae485bbad19380721ca55f530bef1fde"
+      "bytes": 285262,
+      "sha256": "ee24b0dbc3b2848622df750e73739119ab6b12059fd16237b58cfdc9655ac74f"
     },
     {
       "path": "broken_links.json",
-      "bytes": 88,
-      "sha256": "a1cd10743ac33906b35f23e9132deea4a3a52c3dc88b3cdc14f99c28a9f818f9"
+      "bytes": 124,
+      "sha256": "b225206c5e8d06c49690302ff2303b934a7f779c88e1d42a89eb48ad7a91fc2f"
     },
     {
       "path": "comuni_provincia.json",
@@ -100,13 +100,13 @@
     },
     {
       "path": "eventi.json",
-      "bytes": 42744,
-      "sha256": "39896ee371ab94db3081846ccc89f89b32d1b530d166b005d2240542af081948"
+      "bytes": 48294,
+      "sha256": "9a69a5094f286122e4ba11ba26f9cb408a7ae20af0377b09328829d2c6d6f075"
     },
     {
       "path": "eventi_scraped.json",
-      "bytes": 43518,
-      "sha256": "223a646502b7c0bdc064b6ceb38fe9fa21c0b7ad26104e10e1d36d801b6a12f4"
+      "bytes": 48856,
+      "sha256": "b51f8240a90e56eaebb2d3cd4d0b9164290748dccfc16bb60a394cfb8a320ca8"
     },
     {
       "path": "events.json",
@@ -115,28 +115,28 @@
     },
     {
       "path": "events.xml",
-      "bytes": 22471,
-      "sha256": "6d7e2cb2d71c8341ab6a6e06b99ced65966afd8252fbc1f8b2c409515fcb334e"
+      "bytes": 22488,
+      "sha256": "707203cebed47da40d21b4fade82eddb96dc75d172d3bf9e7b565fd384ea0158"
     },
     {
       "path": "monumenti.json",
-      "bytes": 2139921,
-      "sha256": "16fbefeeed24a072bbe366b09aedd01978fc994481624fbac659f438bdde1a00"
+      "bytes": 2283169,
+      "sha256": "acf1401a51073282698d04f57c79df00a589df1c1da869cac7d9f8e059547335"
     },
     {
       "path": "panorami.json",
-      "bytes": 155703,
-      "sha256": "9b50eda6f65ffb8fd48c797041f90202f872aef328412306d41fef2d402431fc"
+      "bytes": 164360,
+      "sha256": "ac1ed68e4f7ff57723c6a16148be0d3850403ec7995d02781c7a8598bddcf26a"
     },
     {
       "path": "parchi.json",
-      "bytes": 7909,
-      "sha256": "19eb79f225d9974d55ab6ee5b341b1df1cf0843f2398e6c35011cde3b7f8f298"
+      "bytes": 8660,
+      "sha256": "78af080f6ed1697f5ae94d0a8d8c5697f37e214bb52e224a858bfa3ee4eef0ef"
     },
     {
       "path": "rag/chunks.jsonl",
-      "bytes": 2482806,
-      "sha256": "4900886f987720987dfd2525a8d1ffe095586462076cef1647688691f4dd8287"
+      "bytes": 2484273,
+      "sha256": "83a5ca6756534cd943b8c18e85e0151308bba4bcba908088c4597062f8a641ff"
     },
     {
       "path": "reports/duplicates.json",
@@ -146,22 +146,22 @@
     {
       "path": "reports/quality.json",
       "bytes": 14295,
-      "sha256": "47abded890ca1f6cfbbb90356c33782ed3485f04c8e19889a2f3420f42bc397f"
+      "sha256": "431c7cdee0cfccd6924f08f1413e7623b8a812bb2a9f5731eb3e165086d22c8f"
     },
     {
       "path": "sentieri.json",
-      "bytes": 869341,
-      "sha256": "d3aebf06e61c01a7619e666a83ab9e16360b4f9c2c7aef7461d7f7f515366298"
+      "bytes": 932595,
+      "sha256": "0397ac765aa1dc220a0bf980185ecdf74f383c2474e8496e21edb83d0394cf3f"
     },
     {
       "path": "sources.json",
-      "bytes": 9152,
-      "sha256": "260209151c199be8ec52284a5917985cb2823dcae61038263900da837c397dcb"
+      "bytes": 9355,
+      "sha256": "5a3499702b27232d59cb7dc0bc9ddde6b0d4c7666e9331160e504ce3fbba043f"
     },
     {
       "path": "spiagge.json",
-      "bytes": 41735,
-      "sha256": "c7121a861f7c0b1c7e3bd711eb90a253367ba7ae94e22873d5cc1b7e04b9f5c4"
+      "bytes": 44442,
+      "sha256": "c5f1b6fcd7cb73fffcfdb99f560f714a1e4a5b3b2c408752db3891012a3e146b"
     },
     {
       "path": "voice-assistant.json",
