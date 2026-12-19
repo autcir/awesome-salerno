@@ -13,6 +13,11 @@
 
 # Awesome Salerno
 
+> [!WARNING]
+> **Deprecato.** Questo repository è archiviato e non è più usato da SalernOS. I dati e gli script sono conservati solo come archivio storico e non vengono più aggiornati. Il progetto attivo è [SalernOS](https://salernos.it).
+>
+> **Deprecated.** This repository is archived and no longer used by SalernOS. Data and scripts are kept as a historical archive only and are no longer updated. The active project is [SalernOS](https://salernos.it).
+
 <sub>The curated list of tourism data for Salerno, Amalfi Coast and Cilento.</sub>
 
 <sub>English list below &middot; <a href="#in-italiano">Leggi in italiano</a> &middot; the map UI has an EN/IT switch.</sub>
